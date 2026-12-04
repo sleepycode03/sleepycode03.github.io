@@ -139,18 +139,22 @@
     if (!experienceList) return;
 
     experienceList.innerHTML = data.experiences
-      .map(
-        (item) => `
+      .map((item) => {
+        const linkHtml = item.url
+          ? `<a class="timeline-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.urlLabel || item.url)} ↗</a>`
+          : "";
+        return `
         <article class="card timeline-item">
           <div class="timeline-period">${escapeHtml(item.period)}</div>
           <div class="timeline-content">
             <h3>${escapeHtml(item.title)}</h3>
             <div class="timeline-role">${escapeHtml(item.role)}</div>
             <p class="timeline-desc">${escapeHtml(item.desc)}</p>
+            ${linkHtml}
           </div>
         </article>
-      `
-      )
+      `;
+      })
       .join("");
   }
 

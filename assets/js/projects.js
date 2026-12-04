@@ -331,7 +331,9 @@ window.PORTFOLIO_DATA = {
       period: "실무 경험",
       title: "(주)삼쩜일사",
       role: "카미봇파이(Kamibot Pi) 홈페이지 제작 아르바이트",
-      desc: "제품 안내 웹 페이지 구성 및 화면 구현"
+      desc: "제품 안내 웹 페이지 구성 및 화면 구현",
+      url: "https://kamibot.com/",
+      urlLabel: "kamibot.com"
     }
   ]
 };
