@@ -33,6 +33,7 @@ window.PORTFOLIO_DATA = {
       note: "다양한 도메인 구현 경험",
       items: [
         { name: "Kotlin / Java (Android)", primary: false },
+        { name: "Processing (Java)", primary: false },
         { name: "React Native", primary: false },
         { name: "Python (PyQt5 / PyQt4 / CLI)", primary: false },
         { name: "Selenium / BeautifulSoup4", primary: false },
@@ -53,6 +54,57 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "algorithm-visualizer",
+      category: "algorithm",
+      categoryLabel: "PROCESSING · ALGORITHM",
+      period: "2026.09 ~ 2026.11",
+      title: "자료구조·알고리즘 시각화 아카이브 (Algorithm Visualizer)",
+      subtitle: "Processing(Java)으로 정렬·균형 트리(RB/B-Tree)·스택 계산기·DP·BFS/DFS·MST 동작을 애니메이션으로 시각화",
+      summary:
+        "정렬, 트리, 스택, 동적 계획법(DP), 그래프 탐색, 최소 신장 트리(MST)까지 주요 자료구조와 알고리즘의 내부 동작을 콘솔 출력에 그치지 않고 Processing 그래픽 캔버스 위 단계별 애니메이션과 대화형 제어 UI로 시각화한 학습 아카이브입니다.",
+      role: "알고리즘 구현 및 Processing 시각화 UI 설계",
+      stack: ["Processing 4", "Java", "Data Structures", "Algorithms"],
+      workflow: [
+        "SortAnimation · Array: 6가지 정렬(선택·버블·삽입·퀵·병합·힙) 비교/스왑 과정과 단계별 막대 이동을 애니메이션으로 재생",
+        "BinarySearchTree: Red-Black Tree 및 B-Tree 모드를 전환하며 마우스 클릭 삽입/삭제와 순회 결과 시각화",
+        "Infix → Postfix 계산기 & DP 돌 놓기: java.util.Stack 수식 변환·연산과 4가지 패턴 DP 테이블 채우기 과정을 단계별 제어로 확인",
+        "BFS / DFS · MST: 무작위 그래프 위 탐색 방문 순서 애니메이션 및 Kruskal(Union-Find 사이클 판별)·Prim 최소 신장 트리 도출"
+      ],
+      highlights: [
+        "6종 정렬 애니메이션부터 RB-Tree / B-Tree, Stack 수식 변환, DP 돌 놓기, BFS/DFS, Kruskal/Prim MST까지 7개 핵심 주제 구현",
+        "속도 조절(a/s, ↑/↓), 단계별 진행(→), 모드 전환(1/2) 및 DP 테이블 셀 클릭 점프 등 인터랙티브 학습 제어 지원",
+        "모든 시각화 주제의 실제 실행 과정을 GIF 6종 및 콘솔 캡처 PNG 6종으로 기록"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework2-1.gif",
+          label: "정렬 애니메이션 (SortAnimation)"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework3-1.gif",
+          label: "균형 트리 (RB-Tree · B-Tree)"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework4-1.gif",
+          label: "스택 중위→후위 수식 계산기"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework5-1.gif",
+          label: "DP 돌 놓기 문제 시각화"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework6-1.gif",
+          label: "그래프 BFS / DFS 탐색"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework7-1.gif",
+          label: "최소 신장 트리 (Kruskal · Prim MST)"
+        }
+      ],
+      repoUrl: "https://github.com/sleepycode03/algorithm-visualizer",
+      repoLabel: "GitHub 저장소"
+    },
     {
       id: "pet-diary-site",
       category: "web",
