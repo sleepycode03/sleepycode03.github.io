@@ -161,28 +161,6 @@ window.PORTFOLIO_DATA = {
       repoLabel: "GitHub 저장소"
     },
     {
-      id: "kamibot-pi-web",
-      category: "experience",
-      categoryLabel: "WORK · WEB",
-      period: "실무 아르바이트",
-      title: "(주)삼쩜일사 카미봇파이(Kamibot Pi) 홈페이지 제작",
-      subtitle: "실제 기업 제품 소개 및 안내를 목적으로 진행한 홈페이지 제작 실무 경험",
-      summary:
-        "(주)삼쩜일사에서 진행한 카미봇파이 홈페이지 제작 아르바이트를 통해 실제 서비스 대상 웹 페이지 구성과 요구사항 반영 과정을 경험했습니다.",
-      role: "홈페이지 제작 아르바이트 참여",
-      stack: ["HTML5", "CSS3", "JavaScript", "Web UI"],
-      workflow: [
-        "제품 안내에 필요한 주요 섹션 구조와 정보 배치 기준 정리",
-        "시안·요구사항에 맞춰 웹 페이지 UI 구현 및 레이아웃·시인성 점검"
-      ],
-      highlights: [
-        "제품 특성과 핵심 안내 정보가 명확히 드러나도록 화면 구조 설계 및 구현",
-        "외부 공개 목적의 웹 페이지를 제작하며 사용자 관점의 시인성과 완성도 점검"
-      ],
-      repoUrl: null,
-      repoLabel: null
-    },
-    {
       id: "android-image-classifier",
       category: "app",
       categoryLabel: "ANDROID · KOTLIN",
