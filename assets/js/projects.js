@@ -380,37 +380,6 @@ window.PORTFOLIO_DATA = {
       ],
       repoUrl: "https://github.com/sleepycode03/python-socket-chat",
       repoLabel: "GitHub 저장소"
-    },
-    {
-      id: "hangman-game",
-      category: "python",
-      categoryLabel: "PYTHON · CLI",
-      period: "2017.12.27",
-      title: "행맨 게임 (Hangman Game)",
-      subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
-      summary:
-        "외부 패키지 없이 Python 기본 문법과 random.randint만으로 단어 추리 루프, 단계별 ASCII 그래픽, 사용자 입력 예외 검사를 구현한 콘솔 행맨 게임입니다.",
-      role: "게임 루프 및 입력 검증 로직 단독 구현",
-      stack: ["Python 3", "random"],
-      workflow: [
-        "word()로 내장 영단어 목록에서 1개 단어를 무작위 선택하고 blank()로 '-' 마스킹 문자열 생성",
-        "guess()에서 1글자 영문 소문자 여부 및 이미 틀렸거나 맞힌 글자 중복 입력을 차단",
-        "포함 여부에 따라 '-'를 알파벳으로 치환하거나 HangmanImage 단계를 올려 7단계 ASCII 아트 출력",
-        "6회 오답(패배) 또는 전체 글자 완성(승리) 시 결과 출력 후 재시작 여부 확인"
-      ],
-      highlights: [
-        "오답 횟수에 따라 단계별로 그려지는 7단계 ASCII 행맨 그래픽 구현",
-        "입력 길이·문자 종류·중복 입력(오답/정답 모두)까지 세분화해 예외 처리",
-        "외부 라이브러리 없이 표준 라이브러리만으로 완결된 콘솔 게임 루프 구성"
-      ],
-      screenshots: [
-        {
-          src: "https://raw.githubusercontent.com/sleepycode03/hangman-game/master/screenshots/cli.png",
-          label: "CLI 실행 화면"
-        }
-      ],
-      repoUrl: "https://github.com/sleepycode03/hangman-game",
-      repoLabel: "GitHub 저장소"
     }
   ],
 
