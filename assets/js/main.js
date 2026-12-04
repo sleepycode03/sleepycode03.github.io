@@ -13,9 +13,7 @@
   const projectsGrid = document.getElementById("projects-grid");
   const filterTabs = document.getElementById("project-filters");
   const experienceList = document.getElementById("experience-list");
-  const copyEmailBtn = document.getElementById("copy-email");
   const footerYear = document.getElementById("footer-year");
-  const toastEl = document.getElementById("toast");
 
   const modal = document.getElementById("project-modal");
   const modalClose = document.getElementById("modal-close");
@@ -29,7 +27,6 @@
 
   let activeFilter = "all";
   let lastFocusedEl = null;
-  let toastTimer = null;
 
   function escapeHtml(value) {
     return String(value)
@@ -38,16 +35,6 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
-  }
-
-  function showToast(message) {
-    if (!toastEl) return;
-    toastEl.textContent = message;
-    toastEl.classList.add("is-visible");
-    window.clearTimeout(toastTimer);
-    toastTimer = window.setTimeout(() => {
-      toastEl.classList.remove("is-visible");
-    }, 2200);
   }
 
   function initTheme() {
@@ -269,20 +256,7 @@
     });
   }
 
-  function initContact() {
-    if (copyEmailBtn) {
-      copyEmailBtn.addEventListener("click", async () => {
-        const email = copyEmailBtn.dataset.email || "";
-        if (!email) return;
-        try {
-          await navigator.clipboard.writeText(email);
-          showToast("이메일 주소가 복사되었습니다.");
-        } catch {
-          showToast(email);
-        }
-      });
-    }
-
+  function initFooter() {
     if (footerYear) {
       footerYear.textContent = String(new Date().getFullYear());
     }
@@ -294,5 +268,5 @@
   renderProjects(activeFilter);
   renderExperience();
   initProjectsInteraction();
-  initContact();
+  initFooter();
 })();
