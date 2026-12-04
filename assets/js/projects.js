@@ -37,8 +37,7 @@ window.PORTFOLIO_DATA = {
         { name: "React Native", level: "learning" },
         { name: "Python (PyQt5 / PyQt4 / CLI)", level: "used" },
         { name: "Selenium / BeautifulSoup4", level: "used" },
-        { name: "TCP Socket / Threading", level: "used" },
-        { name: "C# (.NET / Unity)", level: "learning" },
+        { name: "C# (Unity)", level: "learning" },
         { name: "C (Arduino)", level: "learning" }
       ]
     },
@@ -47,7 +46,6 @@ window.PORTFOLIO_DATA = {
       note: "버전 관리 및 배포",
       items: [
         { name: "Git / GitHub", level: "core" },
-        { name: "GitHub Pages", level: "used" },
         { name: "Firebase Hosting", level: "used" }
       ]
     }
