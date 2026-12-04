@@ -183,6 +183,16 @@ window.PORTFOLIO_DATA = {
         "RemoteViews 커스텀 알림바와 BroadcastReceiver를 연동한 백그라운드 실시간 폴더 전환 UI 구현",
         "SQLiteOpenHelper 기반 폴더 DB 관리 및 FileExplorer 액티비티 직접 구현"
       ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/android-image-classifier/main/screenshots/main.png",
+          label: "메인 · 필터 실행 화면"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/android-image-classifier/main/screenshots/explorer.png",
+          label: "내장 파일 탐색기"
+        }
+      ],
       repoUrl: "https://github.com/sleepycode03/android-image-classifier",
       repoLabel: "GitHub 저장소"
     },
@@ -207,6 +217,16 @@ window.PORTFOLIO_DATA = {
         "초기 CLI 버전(v1)에 이어 QProgressBar·분할 QListWidget을 갖춘 PyQt5 GUI 버전(v2)으로 확장",
         "실제 영상 기준 댓글 1,000건(약 1분) · 10,000건(약 40~50분) 수집 소요 시간 실측 검증"
       ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/vlive-comment-explorer/master/screenshots/main.png",
+          label: "URL 연결 초기 화면"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/vlive-comment-explorer/master/screenshots/search.png",
+          label: "댓글 수집 · 키워드 검색"
+        }
+      ],
       repoUrl: "https://github.com/sleepycode03/vlive-comment-explorer",
       repoLabel: "GitHub 저장소"
     },
@@ -230,6 +250,16 @@ window.PORTFOLIO_DATA = {
         "QMainWindow 단일 창 내 상태 변수(MainWindowState) 기반 화면 전환 및 뒤로가기 흐름 구현",
         "기본 시저 치환 키 외 다수의 사용자 정의 키를 추가·조회·선택 삭제·전체 삭제하는 관리 UI 구성",
         "subKey 서브 윈도우 입력 포맷 검증 및 QMessageBox 오류 알림 처리"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/SolveSecret/master/screenshots/main.png",
+          label: "메인 화면"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/SolveSecret/master/screenshots/encrypt.png",
+          label: "평문 암호화 실행"
+        }
       ],
       repoUrl: "https://github.com/sleepycode03/SolveSecret",
       repoLabel: "GitHub 저장소"
@@ -258,7 +288,11 @@ window.PORTFOLIO_DATA = {
       screenshots: [
         {
           src: "https://raw.githubusercontent.com/sleepycode03/modify_music_title/master/screenshots/cli.png",
-          label: "CLI 실행 화면"
+          label: "v1. CLI 실행 화면"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/modify_music_title/master/screenshots/gui.png",
+          label: "v2. PyQt5 GUI 실행 화면"
         }
       ],
       repoUrl: "https://github.com/sleepycode03/modify_music_title",
@@ -283,6 +317,16 @@ window.PORTFOLIO_DATA = {
       highlights: [
         "GUI 이벤트 루프가 멈추지 않도록 별도 수신 스레드로 소켓 데이터를 비동기 수신 처리",
         "서버(chat_server.py)와 클라이언트(chat_client.py) 양측 GUI 및 도움말·대화 내역 관리 기능 구현"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/python-socket-chat/main/screenshots/lobby.png",
+          label: "초기 대기 화면"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/python-socket-chat/main/screenshots/chat.png",
+          label: "서버 · 클라이언트 1:1 채팅"
+        }
       ],
       repoUrl: "https://github.com/sleepycode03/python-socket-chat",
       repoLabel: "GitHub 저장소"
