@@ -1,3 +1,10 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# Local reference archives (not for GitHub Pages deployment)
+과거 데이터1/
+과거 데이터2/
+과거 데이터3/
+직접 만든 앱/
+
