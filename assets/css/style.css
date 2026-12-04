@@ -108,7 +108,7 @@ h1, h2, h3, h4, p {
 }
 
 .section {
-  padding: 88px 0;
+  padding: 64px 0;
 }
 
 .section-muted {
@@ -250,40 +250,50 @@ h1, h2, h3, h4, p {
   display: none;
 }
 
-/* Hero */
+/* Hero / Compact Intro */
 .hero {
-  padding: 88px 0 72px;
+  padding: 48px 0 40px;
+  border-bottom: 1px solid var(--border);
 }
 
 .hero-inner {
-  max-width: 780px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.hero-top {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .hero-title {
-  font-size: clamp(32px, 5vw, 48px);
+  font-size: clamp(26px, 3.6vw, 34px);
   font-weight: 800;
-  line-height: 1.22;
-  letter-spacing: -0.03em;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
 }
 
-.hero-title .accent {
-  color: var(--accent);
+.hero-name-en {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-left: 6px;
 }
 
 .hero-desc {
-  margin-top: 22px;
-  font-size: 17px;
-  line-height: 1.75;
+  font-size: 15px;
   color: var(--text-secondary);
-  max-width: 62ch;
 }
 
 .hero-cta {
-  margin-top: 32px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .btn {
@@ -337,44 +347,12 @@ h1, h2, h3, h4, p {
   background: var(--bg-muted);
 }
 
-/* Cards & About */
+/* Cards */
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.about-card {
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.card-index {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--accent);
-  letter-spacing: 0.06em;
-}
-
-.about-card h3 {
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-
-.about-card p {
-  font-size: 14.5px;
-  color: var(--text-secondary);
-  line-height: 1.7;
 }
 
 /* Skills */
@@ -606,6 +584,7 @@ h1, h2, h3, h4, p {
 /* Footer */
 .site-footer {
   padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
   font-size: 13.5px;
   color: var(--text-muted);
 }
@@ -743,7 +722,6 @@ h1, h2, h3, h4, p {
 
 /* Responsive */
 @media (max-width: 860px) {
-  .about-grid,
   .skills-grid,
   .projects-grid {
     grid-template-columns: 1fr;
@@ -757,11 +735,11 @@ h1, h2, h3, h4, p {
 
 @media (max-width: 680px) {
   .section {
-    padding: 64px 0;
+    padding: 48px 0;
   }
 
   .hero {
-    padding: 64px 0;
+    padding: 36px 0 32px;
   }
 
   .nav-toggle {
