@@ -78,27 +78,27 @@ window.PORTFOLIO_DATA = {
       ],
       screenshots: [
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework2-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/sort-animation.gif",
           label: "정렬 애니메이션 (SortAnimation)"
         },
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework3-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/balanced-trees.gif",
           label: "균형 트리 (RB-Tree · B-Tree)"
         },
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework4-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/infix-postfix-calculator.gif",
           label: "스택 중위→후위 수식 계산기"
         },
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework5-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/pebble-placement-dp.gif",
           label: "DP 돌 놓기 문제 시각화"
         },
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework6-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/bfs-dfs-traversal.gif",
           label: "그래프 BFS / DFS 탐색"
         },
         {
-          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/homework/homework7-1.gif",
+          src: "https://raw.githubusercontent.com/sleepycode03/algorithm-visualizer/main/assets/mst-kruskal-prim.gif",
           label: "최소 신장 트리 (Kruskal · Prim MST)"
         }
       ],
