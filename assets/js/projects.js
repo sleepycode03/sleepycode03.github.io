@@ -35,6 +35,7 @@ window.PORTFOLIO_DATA = {
         { name: "Kotlin (Android)", primary: false },
         { name: "React Native", primary: false },
         { name: "Python (PyQt4 / CLI)", primary: false },
+        { name: "Selenium / BeautifulSoup4", primary: false },
         { name: "C# (.NET / Unity)", primary: false },
         { name: "Java", primary: false },
         { name: "C (Arduino)", primary: false }
@@ -56,7 +57,7 @@ window.PORTFOLIO_DATA = {
       id: "pet-diary-site",
       category: "web",
       categoryLabel: "WEB · REACT",
-      period: "2023.12",
+      period: "최초 개발 2023.12.19",
       title: "반려동물 성장 일지 웹 (Pet Diary)",
       subtitle: "React와 브라우저 내 IndexedDB를 활용해 서버 없이 일지와 체중 변화를 기록·시각화하는 성장 일지 SPA",
       summary:
@@ -66,7 +67,7 @@ window.PORTFOLIO_DATA = {
       highlights: [
         "IndexedDB(DiaryDB)에 사용자 정보와 성장 일지, 이미지 Blob 데이터를 저장·조회하는 DB 컨트롤러 구현",
         "일지 목록(Home), 작성(Create), 상세(Detail), 수정(Update) 페이지 라우팅 및 프로필 설정 팝업 구성",
-        "Recharts를 활용한 반려동물 체중 및 성장 기록 시각화 구현",
+        "Recharts를 활용해 일지에 기록된 날짜별 몸무게 데이터를 연동한 체중 변화 그래프 구현",
         "프론트엔드 화면 흐름과 입력값 예외 처리를 반복 점검하며 사용성 개선"
       ],
       repoUrl: "https://github.com/sleepycode03/pet-diary-site",
@@ -76,7 +77,7 @@ window.PORTFOLIO_DATA = {
       id: "crud-project",
       category: "web",
       categoryLabel: "WEB · EXPRESS · SQL",
-      period: "2023.06",
+      period: "최초 개발 2023.06.01",
       title: "Express & SQLite3 게시판 웹 (CRUD Project)",
       subtitle: "Node.js, Express, EJS, SQLite3 기반으로 게시글 작성·조회·수정·삭제의 전체 흐름을 직접 구축한 서버 사이드 웹",
       summary:
@@ -96,7 +97,7 @@ window.PORTFOLIO_DATA = {
       id: "disaster-safety",
       category: "web",
       categoryLabel: "WEB · STATIC",
-      period: "2023.06",
+      period: "최초 개발 2023.06.21",
       title: "재난 안전 매뉴얼 웹 페이지 (DisasterSafety)",
       subtitle: "화재·지진·태풍·전시상황 등 재난 유형별 정의와 대처 요령을 정리한 반응형 정적 웹 사이트",
       summary:
@@ -133,7 +134,7 @@ window.PORTFOLIO_DATA = {
       id: "solve-secret",
       category: "python",
       categoryLabel: "PYTHON · GUI",
-      period: "2019.07",
+      period: "최초 개발 2019.07.22",
       title: "암호화·복호화 GUI 프로그램 (SolveSecret)",
       subtitle: "Python 3와 PyQt4로 제작한 치환 키 기반 평문 암호화 및 암호문 복호화 데스크톱 프로그램",
       summary:
@@ -149,10 +150,29 @@ window.PORTFOLIO_DATA = {
       repoLabel: "GitHub 저장소"
     },
     {
+      id: "vlive-comment-explorer",
+      category: "python",
+      categoryLabel: "PYTHON · CRAWLER",
+      period: "최초 개발 2019.08.14",
+      title: "V LIVE 댓글 탐색기 (vlive-comment-explorer)",
+      subtitle: "Selenium과 BeautifulSoup4로 V LIVE 영상 댓글을 수집·검색하고 유저별 리포트를 생성하는 Python CLI 도구",
+      summary:
+        "동적 웹페이지의 대량 댓글을 수집해 로컬 파일(chat_list.txt)로 저장한 뒤, 키워드·작성자 검색 및 유저별 텍스트 리포트 추출까지 처리할 수 있도록 만든 Python 크롤링·탐색 도구입니다. (대상 서비스 종료에 따른 아카이브 프로젝트)",
+      role: "크롤링, 검색 및 리포트 생성 로직 단독 구현",
+      stack: ["Python 3", "Selenium", "BeautifulSoup4"],
+      highlights: [
+        "Headless Chrome으로 댓글 페이지네이션을 순회하며 닉네임·내용·이모티콘·작성 시각 수집",
+        "대량 댓글 로딩 시 이미 로드된 댓글 DOM 노드를 hide() 처리해 브라우저 렌더링 부하 완화",
+        "최초 1회 수집 후 메모리 내 데이터에서 키워드 검색, 작성자 검색, 유저별 리포트 파일 생성 지원"
+      ],
+      repoUrl: "https://github.com/sleepycode03/vlive-comment-explorer",
+      repoLabel: "GitHub 저장소"
+    },
+    {
       id: "modify-music-title",
       category: "python",
       categoryLabel: "PYTHON · CLI",
-      period: "2019.12",
+      period: "최초 개발 2019.12.27",
       title: "음악 파일명 일괄 정리 도구 (modify_music_title)",
       subtitle: "지정한 폴더 내 음악 파일 이름의 구분자 공백 추가, 앞부분 자르기, 아티스트-제목 순서 변경을 수행하는 Python CLI 도구",
       summary:
@@ -171,7 +191,7 @@ window.PORTFOLIO_DATA = {
       id: "self-made-hangman",
       category: "python",
       categoryLabel: "PYTHON · CLI",
-      period: "2019.12",
+      period: "최초 개발 2019.12.27",
       title: "행맨 콘솔 게임 (self_made_hangman)",
       subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
       summary:
