@@ -57,7 +57,7 @@ window.PORTFOLIO_DATA = {
       id: "pet-diary-site",
       category: "web",
       categoryLabel: "WEB · REACT",
-      period: "최초 개발 2023.12.19",
+      period: "2023.12.19",
       title: "반려동물 성장 일지 웹 (Pet Diary)",
       subtitle: "React와 브라우저 내 IndexedDB를 활용해 서버 없이 일지와 체중 변화를 기록·시각화하는 성장 일지 SPA",
       summary:
@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
       id: "crud-project",
       category: "web",
       categoryLabel: "WEB · EXPRESS · SQL",
-      period: "최초 개발 2023.06.01",
+      period: "2023.06.01",
       title: "Express & SQLite3 게시판 웹 (CRUD Project)",
       subtitle: "Node.js, Express, EJS, SQLite3 기반으로 게시글 작성·조회·수정·삭제의 전체 흐름을 직접 구축한 서버 사이드 웹",
       summary:
@@ -97,7 +97,7 @@ window.PORTFOLIO_DATA = {
       id: "disaster-safety",
       category: "web",
       categoryLabel: "WEB · STATIC",
-      period: "최초 개발 2023.06.21",
+      period: "2023.06.21",
       title: "재난 안전 매뉴얼 웹 페이지 (DisasterSafety)",
       subtitle: "화재·지진·태풍·전시상황 등 재난 유형별 정의와 대처 요령을 정리한 반응형 정적 웹 사이트",
       summary:
@@ -134,7 +134,7 @@ window.PORTFOLIO_DATA = {
       id: "solve-secret",
       category: "python",
       categoryLabel: "PYTHON · GUI",
-      period: "최초 개발 2019.07.22",
+      period: "2019.07.22",
       title: "암호화·복호화 GUI 프로그램 (SolveSecret)",
       subtitle: "Python 3와 PyQt4로 제작한 치환 키 기반 평문 암호화 및 암호문 복호화 데스크톱 프로그램",
       summary:
@@ -153,7 +153,7 @@ window.PORTFOLIO_DATA = {
       id: "vlive-comment-explorer",
       category: "python",
       categoryLabel: "PYTHON · CRAWLER",
-      period: "최초 개발 2019.08.14",
+      period: "2019.08.14",
       title: "V LIVE 댓글 탐색기 (vlive-comment-explorer)",
       subtitle: "Selenium과 BeautifulSoup4로 V LIVE 영상 댓글을 수집·검색하고 유저별 리포트를 생성하는 Python CLI 도구",
       summary:
@@ -172,7 +172,7 @@ window.PORTFOLIO_DATA = {
       id: "modify-music-title",
       category: "python",
       categoryLabel: "PYTHON · CLI",
-      period: "최초 개발 2019.12.27",
+      period: "2019.12.27",
       title: "음악 파일명 일괄 정리 도구 (modify_music_title)",
       subtitle: "지정한 폴더 내 음악 파일 이름의 구분자 공백 추가, 앞부분 자르기, 아티스트-제목 순서 변경을 수행하는 Python CLI 도구",
       summary:
@@ -191,7 +191,7 @@ window.PORTFOLIO_DATA = {
       id: "self-made-hangman",
       category: "python",
       categoryLabel: "PYTHON · CLI",
-      period: "최초 개발 2019.12.27",
+      period: "2019.12.27",
       title: "행맨 콘솔 게임 (self_made_hangman)",
       subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
       summary:
