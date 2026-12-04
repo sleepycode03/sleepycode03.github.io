@@ -188,11 +188,11 @@ window.PORTFOLIO_DATA = {
       repoLabel: "GitHub 저장소"
     },
     {
-      id: "self-made-hangman",
+      id: "hangman-game",
       category: "python",
       categoryLabel: "PYTHON · CLI",
       period: "2019.12.27",
-      title: "행맨 콘솔 게임 (self_made_hangman)",
+      title: "행맨 게임 (Hangman Game)",
       subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
       summary:
         "외부 라이브러리 없이 Python 기본 문법과 random 모듈만으로 구현한 텍스트 기반 행맨(Hangman) 게임입니다.",
@@ -203,7 +203,7 @@ window.PORTFOLIO_DATA = {
         "한 글자 영문 소문자 여부, 이미 틀린 글자, 이미 맞힌 글자 중복 입력 검사 구현",
         "승리·패배 판정 시 정답 공개 및 재시작 선택 기능 제공"
       ],
-      repoUrl: "https://github.com/sleepycode03/self_made_hangman",
+      repoUrl: "https://github.com/sleepycode03/hangman-game",
       repoLabel: "GitHub 저장소"
     }
   ],
