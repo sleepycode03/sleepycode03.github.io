@@ -21,8 +21,9 @@ window.PORTFOLIO_DATA = {
       note: "API · CRUD · 데이터 모델링",
       items: [
         { name: "Node.js / Express", primary: true },
-        { name: "Python / Django", primary: true },
+        { name: "Python", primary: true },
         { name: "SQL (SQLite / RDBMS)", primary: true },
+        { name: "Django", primary: false },
         { name: "EJS", primary: false },
         { name: "IndexedDB", primary: false }
       ]
