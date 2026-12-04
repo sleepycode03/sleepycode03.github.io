@@ -217,10 +217,10 @@ window.PORTFOLIO_DATA = {
       categoryLabel: "ANDROID · KOTLIN",
       period: "2020.01.26",
       title: "Android 이미지 자동 분류 앱 (고독한 짤 분류기)",
-      subtitle: "포그라운드 알림바에서 폴더를 전환하며 카카오톡 저장 이미지를 백그라운드로 자동 분류하는 Android 네이티브 앱",
+      subtitle: "포그라운드 알림바에서 폴더를 전환하며 카카오톡 이미지를 자동 분류하는 Android 네이티브 앱 (Google Play 출시 · 현재 배포 종료)",
       summary:
-        "초기 PhoneGap(Cordova) 프로토타입에서 파일 접근과 알림바 제어 제약을 겪은 뒤, Android 네이티브(Kotlin + Java + SQLite)로 재설계해 완성한 이미지 자동 분류 앱입니다.",
-      role: "앱 기획, UI · SQLite · 포그라운드 서비스 단독 구현",
+        "초기 PhoneGap(Cordova) 프로토타입에서 파일 접근과 알림바 제어 제약을 겪은 뒤, Android 네이티브(Kotlin + Java + SQLite)로 재설계해 완성하고 Google Play 스토어에 출시했던 이미지 자동 분류 앱입니다. (현재는 스토어에서 내려간 상태입니다.)",
+      role: "앱 기획, UI · SQLite · 포그라운드 서비스 구현 및 스토어 출시",
       stack: ["Kotlin", "Java", "Android SDK", "SQLite", "RecyclerView", "ForegroundService"],
       workflow: [
         "FileExplorer 액티비티에서 대상 폴더를 선택해 katalkimage.db(SQLite)에 저장하고 RecyclerView로 표시",
@@ -229,6 +229,7 @@ window.PORTFOLIO_DATA = {
         "백그라운드 folder_filtering_thread가 Pictures/KakaoTalk 경로를 감시해 새 이미지를 선택된 폴더로 자동 이동"
       ],
       highlights: [
+        "Google Play 스토어 실제 출시 경험 보유 (현재는 스토어 배포 종료)",
         "하이브리드(PhoneGap) 프로토타입의 로컬 파일·알림 제어 한계를 Android 네이티브(Kotlin/Java) 전환으로 해결",
         "RemoteViews 커스텀 알림바와 BroadcastReceiver를 연동한 백그라운드 실시간 폴더 전환 UI 구현",
         "SQLiteOpenHelper 기반 폴더 DB 관리 및 FileExplorer 액티비티 직접 구현"
