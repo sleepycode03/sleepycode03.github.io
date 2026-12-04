@@ -9,46 +9,46 @@ window.PORTFOLIO_DATA = {
       group: "Web Frontend",
       note: "주력 분야",
       items: [
-        { name: "JavaScript (ES6+)", primary: true },
-        { name: "React", primary: true },
-        { name: "Vue", primary: false },
-        { name: "HTML5 / CSS3", primary: true },
-        { name: "Bootstrap", primary: true }
+        { name: "JavaScript (ES6+)", level: "core" },
+        { name: "React", level: "core" },
+        { name: "Vue", level: "learning" },
+        { name: "HTML5 / CSS3", level: "core" },
+        { name: "Bootstrap", level: "used" }
       ]
     },
     {
       group: "Web Backend & Database",
       note: "API · CRUD · 데이터 모델링",
       items: [
-        { name: "Node.js / Express", primary: true },
-        { name: "Python", primary: true },
-        { name: "SQL (SQLite / RDBMS)", primary: true },
-        { name: "Django", primary: false },
-        { name: "EJS", primary: true },
-        { name: "IndexedDB", primary: true }
+        { name: "Node.js / Express", level: "core" },
+        { name: "Python", level: "core" },
+        { name: "SQL (SQLite / RDBMS)", level: "core" },
+        { name: "Django", level: "learning" },
+        { name: "EJS", level: "used" },
+        { name: "IndexedDB", level: "used" }
       ]
     },
     {
       group: "App & Desktop & Embedded",
       note: "다양한 도메인 구현 경험",
       items: [
-        { name: "Kotlin / Java (Android)", primary: true },
-        { name: "Processing (Java)", primary: true },
-        { name: "React Native", primary: false },
-        { name: "Python (PyQt5 / PyQt4 / CLI)", primary: true },
-        { name: "Selenium / BeautifulSoup4", primary: true },
-        { name: "TCP Socket / Threading", primary: true },
-        { name: "C# (.NET / Unity)", primary: false },
-        { name: "C (Arduino)", primary: false }
+        { name: "Kotlin / Java (Android)", level: "core" },
+        { name: "Processing (Java)", level: "used" },
+        { name: "React Native", level: "learning" },
+        { name: "Python (PyQt5 / PyQt4 / CLI)", level: "used" },
+        { name: "Selenium / BeautifulSoup4", level: "used" },
+        { name: "TCP Socket / Threading", level: "used" },
+        { name: "C# (.NET / Unity)", level: "learning" },
+        { name: "C (Arduino)", level: "learning" }
       ]
     },
     {
       group: "Tools & Workflow",
       note: "버전 관리 및 배포",
       items: [
-        { name: "Git / GitHub", primary: true },
-        { name: "GitHub Pages", primary: true },
-        { name: "Firebase Hosting", primary: true }
+        { name: "Git / GitHub", level: "core" },
+        { name: "GitHub Pages", level: "used" },
+        { name: "Firebase Hosting", level: "used" }
       ]
     }
   ],

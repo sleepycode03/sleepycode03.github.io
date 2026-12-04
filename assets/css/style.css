@@ -369,6 +369,12 @@ h1, h2, h3, h4, p {
   border-color: var(--accent);
 }
 
+.legend-dot-learning {
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--text-muted);
+}
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -420,6 +426,14 @@ h1, h2, h3, h4, p {
   border-color: color-mix(in srgb, var(--accent) 26%, transparent);
   color: var(--accent);
   font-weight: 600;
+}
+
+.tag-learning {
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+  font-weight: 400;
 }
 
 /* Projects */

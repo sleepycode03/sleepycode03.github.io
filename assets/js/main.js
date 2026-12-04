@@ -85,10 +85,15 @@
           </div>
           <div class="tag-list">
             ${group.items
-              .map(
-                (item) =>
-                  `<span class="tag ${item.primary ? "tag-primary" : ""}">${escapeHtml(item.name)}</span>`
-              )
+              .map((item) => {
+                const tierClass =
+                  item.level === "core"
+                    ? "tag-primary"
+                    : item.level === "learning"
+                    ? "tag-learning"
+                    : "";
+                return `<span class="tag ${tierClass}">${escapeHtml(item.name)}</span>`;
+              })
               .join("")}
           </div>
         </article>
