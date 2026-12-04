@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
         { name: "React", primary: true },
         { name: "Vue", primary: false },
         { name: "HTML5 / CSS3", primary: true },
-        { name: "Bootstrap", primary: false }
+        { name: "Bootstrap", primary: true }
       ]
     },
     {
@@ -24,20 +24,20 @@ window.PORTFOLIO_DATA = {
         { name: "Python", primary: true },
         { name: "SQL (SQLite / RDBMS)", primary: true },
         { name: "Django", primary: false },
-        { name: "EJS", primary: false },
-        { name: "IndexedDB", primary: false }
+        { name: "EJS", primary: true },
+        { name: "IndexedDB", primary: true }
       ]
     },
     {
       group: "App & Desktop & Embedded",
       note: "다양한 도메인 구현 경험",
       items: [
-        { name: "Kotlin / Java (Android)", primary: false },
-        { name: "Processing (Java)", primary: false },
+        { name: "Kotlin / Java (Android)", primary: true },
+        { name: "Processing (Java)", primary: true },
         { name: "React Native", primary: false },
-        { name: "Python (PyQt5 / PyQt4 / CLI)", primary: false },
-        { name: "Selenium / BeautifulSoup4", primary: false },
-        { name: "TCP Socket / Threading", primary: false },
+        { name: "Python (PyQt5 / PyQt4 / CLI)", primary: true },
+        { name: "Selenium / BeautifulSoup4", primary: true },
+        { name: "TCP Socket / Threading", primary: true },
         { name: "C# (.NET / Unity)", primary: false },
         { name: "C (Arduino)", primary: false }
       ]
@@ -47,8 +47,8 @@ window.PORTFOLIO_DATA = {
       note: "버전 관리 및 배포",
       items: [
         { name: "Git / GitHub", primary: true },
-        { name: "GitHub Pages", primary: false },
-        { name: "Firebase Hosting", primary: false }
+        { name: "GitHub Pages", primary: true },
+        { name: "Firebase Hosting", primary: true }
       ]
     }
   ],
