@@ -21,6 +21,10 @@
   const modalTitle = document.getElementById("modal-title");
   const modalSummary = document.getElementById("modal-summary");
   const modalMeta = document.getElementById("modal-meta");
+  const modalShotsSection = document.getElementById("modal-shots-section");
+  const modalShots = document.getElementById("modal-shots");
+  const modalWorkflowSection = document.getElementById("modal-workflow-section");
+  const modalWorkflow = document.getElementById("modal-workflow");
   const modalHighlights = document.getElementById("modal-highlights");
   const modalTags = document.getElementById("modal-tags");
   const modalFooter = document.getElementById("modal-footer");
@@ -169,6 +173,39 @@
         <span>${escapeHtml(project.role)}</span>
       </div>
     `;
+
+    const shots = Array.isArray(project.screenshots) ? project.screenshots : [];
+    if (modalShotsSection && modalShots) {
+      if (shots.length > 0) {
+        modalShots.innerHTML = shots
+          .map(
+            (shot) => `
+            <a class="modal-shot" href="${escapeHtml(shot.src)}" target="_blank" rel="noopener noreferrer" title="새 탭에서 크게 보기">
+              <img src="${escapeHtml(shot.src)}" alt="${escapeHtml(shot.label)}" loading="lazy" />
+              <figcaption>${escapeHtml(shot.label)} ↗</figcaption>
+            </a>
+          `
+          )
+          .join("");
+        modalShotsSection.hidden = false;
+      } else {
+        modalShots.innerHTML = "";
+        modalShotsSection.hidden = true;
+      }
+    }
+
+    const workflow = Array.isArray(project.workflow) ? project.workflow : [];
+    if (modalWorkflowSection && modalWorkflow) {
+      if (workflow.length > 0) {
+        modalWorkflow.innerHTML = workflow
+          .map((step) => `<li>${escapeHtml(step)}</li>`)
+          .join("");
+        modalWorkflowSection.hidden = false;
+      } else {
+        modalWorkflow.innerHTML = "";
+        modalWorkflowSection.hidden = true;
+      }
+    }
 
     modalHighlights.innerHTML = project.highlights
       .map((line) => `<li>${escapeHtml(line)}</li>`)

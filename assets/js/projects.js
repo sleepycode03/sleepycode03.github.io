@@ -1,7 +1,6 @@
 /**
  * 포트폴리오 데이터 정의 파일
- * 추후 TF라이프 계정 등 다른 계정의 프로젝트를 추가할 때는
- * PROJECTS 배열에 동일 형식으로 객체를 추가하면 자동으로 렌더링됩니다.
+ * 프로젝트 추가 시 projects 배열에 동일 형식으로 객체를 추가하면 카드와 모달에 자동 반영됩니다.
  */
 
 window.PORTFOLIO_DATA = {
@@ -61,36 +60,35 @@ window.PORTFOLIO_DATA = {
       title: "반려동물 성장 일지 웹 (Pet Diary)",
       subtitle: "React와 브라우저 내 IndexedDB를 활용해 서버 없이 일지와 체중 변화를 기록·시각화하는 성장 일지 SPA",
       summary:
-        "반려동물의 일상과 성장 과정을 날짜별로 기록하고 체중 변화를 한눈에 확인할 수 있도록 만든 React 기반 웹 애플리케이션입니다. 별도 백엔드 없이도 데이터가 유지되도록 브라우저의 IndexedDB를 직접 설계·연동했습니다.",
+        "별도의 백엔드 서버 없이 브라우저 내장 IndexedDB(DiaryDB)를 활용해 반려동물의 사진, 일지, 체중 기록을 로컬에 영속 저장하고 Recharts로 시각화하는 React SPA입니다.",
       role: "웹 프론트엔드 및 클라이언트 DB 설계·구현",
-      stack: ["React 18", "React Router v6", "IndexedDB", "Recharts", "Firebase Hosting"],
+      stack: ["React 18", "React Router v6", "IndexedDB", "Recharts", "Bootstrap Icons", "Firebase Hosting"],
+      workflow: [
+        "앱 실행 시 DiaryDB(버전 2)를 열어 post · user 오브젝트 스토어를 초기화하고 샘플 일지와 프로필 데이터를 적재",
+        "Home(/)에서 post 스토어 전체를 읽어 카드 목록을 출력하고 App 상태(post)와 동기화",
+        "작성(/Create) · 수정(/Update/:id) 화면에서 업로드한 이미지를 FileReader.readAsDataURL로 변환해 날짜·체중(g)·본문과 함께 저장",
+        "상단 프로필 팝업(UserInforPop)에서 post의 날짜별 체중 데이터를 정렬(최근 30건)하여 Recharts 라인 차트로 시각화"
+      ],
       highlights: [
-        "IndexedDB(DiaryDB)에 사용자 정보와 성장 일지, 이미지 Blob 데이터를 저장·조회하는 DB 컨트롤러 구현",
-        "일지 목록(Home), 작성(Create), 상세(Detail), 수정(Update) 페이지 라우팅 및 프로필 설정 팝업 구성",
-        "Recharts를 활용해 일지에 기록된 날짜별 몸무게 데이터를 연동한 체중 변화 그래프 구현",
-        "프론트엔드 화면 흐름과 입력값 예외 처리를 반복 점검하며 사용성 개선"
+        "IndexedDB(DiaryDB)에 사용자 정보와 성장 일지, 이미지 데이터를 저장·조회·수정·삭제하는 DBControler 모듈 구현",
+        "React Router v6 기반 목록(Home), 작성(Create), 상세(Detail), 수정(Update) 라우팅 및 프로필 수정 팝업 구성",
+        "일지 데이터(post)의 날짜·체중(weight)을 연동해 자동 스케일링되는 Recharts 체중 변화 그래프 구현"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/pet-diary-site/main/screenshots/home.png",
+          label: "메인 일지 목록"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/pet-diary-site/main/screenshots/create.png",
+          label: "일지 작성"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/pet-diary-site/main/screenshots/chart.png",
+          label: "프로필 · 체중 그래프"
+        }
       ],
       repoUrl: "https://github.com/sleepycode03/pet-diary-site",
-      repoLabel: "GitHub 저장소"
-    },
-    {
-      id: "crud-project",
-      category: "web",
-      categoryLabel: "WEB · EXPRESS · SQL",
-      period: "2023.06.01",
-      title: "Express & SQLite3 게시판 웹 (CRUD Project)",
-      subtitle: "Node.js, Express, EJS, SQLite3 기반으로 게시글 작성·조회·수정·삭제의 전체 흐름을 직접 구축한 서버 사이드 웹",
-      summary:
-        "웹 백엔드의 기본 동작 원리와 데이터베이스 연동을 익히기 위해 Express 서버와 SQLite3를 직접 연결하여 만든 게시판 웹 애플리케이션입니다.",
-      role: "백엔드 라우팅, SQLite3 연동 및 EJS 뷰 구현",
-      stack: ["Node.js", "Express", "SQLite3", "EJS", "Morgan"],
-      highlights: [
-        "Express 라우터를 통해 목록 조회(/), 작성(/create), 상세 조회(/read/:id), 수정(/modify/:id) 등 CRUD 엔드포인트 구성",
-        "SQLite3(database.db)와 post 테이블을 연동하여 영속적인 게시글 저장 및 조회 구현",
-        "빈 제목 입력 시 기본값 처리 등 입력 예외 상황을 고려한 분기 처리 적용",
-        "EJS 템플릿 엔진과 정적 리소스(public)를 분리하여 서버 사이드 렌더링 구조 정리"
-      ],
-      repoUrl: "https://github.com/sleepycode03/CRUD_project",
       repoLabel: "GitHub 저장소"
     },
     {
@@ -101,15 +99,65 @@ window.PORTFOLIO_DATA = {
       title: "재난 안전 매뉴얼 웹 페이지 (DisasterSafety)",
       subtitle: "화재·지진·태풍·전시상황 등 재난 유형별 정의와 대처 요령을 정리한 반응형 정적 웹 사이트",
       summary:
-        "긴급 상황에서 필요한 재난별 행동 요령을 빠르게 찾아볼 수 있도록 구성한 정적 웹 사이트입니다. 카테고리별 페이지와 아코디언 UI를 적용해 정보 탐색 효율을 높였습니다.",
+        "긴급 재난 상황에서 필요한 행동 요령을 빠르게 찾아볼 수 있도록 화재·지진·전시상황·태풍 4가지 주제를 멀티 페이지 정적 웹으로 구성한 정보 안내 사이트입니다.",
       role: "UI 구조 설계 및 정적 웹 페이지 구현",
-      stack: ["HTML5", "CSS3", "Bootstrap 5"],
+      stack: ["HTML5", "CSS3", "Bootstrap 5.2"],
+      workflow: [
+        "상단 고정 다크 내비게이션 바(navbar)를 통해 화재·지진·전시상황·태풍 4개 페이지로 즉시 이동",
+        "모바일·태블릿 화면 폭에서는 Bootstrap navbar-toggler 버튼으로 햄버거 메뉴 전환",
+        "각 페이지 본문을 Bootstrap Accordion 패널로 구성해 항목별 정의·원인·행동 요령을 접고 펼치며 탐색"
+      ],
       highlights: [
-        "화재, 지진, 전시상황, 태풍 4개 핵심 카테고리로 상단 네비게이션 구조화",
-        "Bootstrap Accordion 컴포넌트를 활용해 대량의 안내 문구를 접고 펼칠 수 있도록 구성",
-        "모바일과 데스크톱 환경 모두에서 읽기 편한 반응형 레이아웃 적용"
+        "화재(index.html), 지진(earthquake.html), 태풍(typhoon.html), 전시상황(war.html) 4개 핵심 카테고리 페이지 구조화",
+        "Bootstrap Accordion 컴포넌트를 적용해 대량의 안전 수칙 문구를 계층별로 읽기 쉽게 정리",
+        "배너 이미지와 커스텀 CSS(style.css)를 조합한 반응형 레이아웃 적용"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/DisasterSafety/main/screenshots/fire.png",
+          label: "화재 안내 페이지"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/DisasterSafety/main/screenshots/earthquake.png",
+          label: "지진 안내 페이지"
+        }
       ],
       repoUrl: "https://github.com/sleepycode03/DisasterSafety",
+      repoLabel: "GitHub 저장소"
+    },
+    {
+      id: "crud-project",
+      category: "web",
+      categoryLabel: "WEB · EXPRESS · SQL",
+      period: "2023.06.01",
+      title: "Express & SQLite3 게시판 웹 (CRUD Project)",
+      subtitle: "Node.js, Express, EJS, SQLite3 기반으로 게시글 작성·조회·수정·삭제·검색을 구현한 SSR 게시판",
+      summary:
+        "웹 백엔드의 요청-응답 흐름과 관계형 DB 연동을 익히기 위해 Express 서버, SQLite3 파일 DB(database.db), EJS 템플릿 엔진을 연결해 구축한 서버 사이드 렌더링 게시판입니다.",
+      role: "백엔드 라우팅, SQLite3 연동 및 EJS 뷰 구현",
+      stack: ["Node.js", "Express 4", "SQLite3", "EJS", "Body-Parser", "Morgan"],
+      workflow: [
+        "서버 시작 시 database.db를 연결하고 morgan 로거, 정적 파일(public/), body-parser 미들웨어를 등록",
+        "GET / 요청 시 post 테이블 전체를 조회해 views/index.ejs로 목록 렌더링",
+        "GET/POST /create · /modify/:id · /delete/:id 라우트에서 SQLite3 INSERT/UPDATE/DELETE 실행 후 /로 리다이렉트",
+        "GET /read/:id에서 단건 상세 조회, POST /search에서 제목·본문 LIKE 키워드 검색 결과(search_result.ejs) 반환"
+      ],
+      highlights: [
+        "Express 라우터를 통한 전체 게시판 CRUD 및 키워드 검색 엔드포인트 설계·구현",
+        "제목 미입력 시 기본값('빈 제목') 처리 등 입력 예외 상황을 고려한 분기 처리 적용",
+        "EJS 템플릿(5개 뷰)과 정적 리소스(public/) 분리 구성"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/CRUD_project/master/screenshots/list.png",
+          label: "게시글 목록"
+        },
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/CRUD_project/master/screenshots/create.png",
+          label: "게시글 작성"
+        }
+      ],
+      repoUrl: "https://github.com/sleepycode03/CRUD_project",
       repoLabel: "GitHub 저장소"
     },
     {
@@ -123,30 +171,76 @@ window.PORTFOLIO_DATA = {
         "(주)삼쩜일사에서 진행한 카미봇파이 홈페이지 제작 아르바이트를 통해 실제 서비스 대상 웹 페이지 구성과 요구사항 반영 과정을 경험했습니다.",
       role: "홈페이지 제작 아르바이트 참여",
       stack: ["HTML5", "CSS3", "JavaScript", "Web UI"],
+      workflow: [
+        "제품 안내에 필요한 주요 섹션 구조와 정보 배치 기준 정리",
+        "시안·요구사항에 맞춰 웹 페이지 UI 구현 및 레이아웃·시인성 점검"
+      ],
       highlights: [
-        "제품 특성과 전달하고자 하는 핵심 정보가 명확히 보이도록 페이지 구성 및 화면 구현",
-        "실제 외부 공개 목적의 웹 페이지를 제작하며 사용자 관점의 시인성과 레이아웃 완성도 점검"
+        "제품 특성과 핵심 안내 정보가 명확히 드러나도록 화면 구조 설계 및 구현",
+        "외부 공개 목적의 웹 페이지를 제작하며 사용자 관점의 시인성과 완성도 점검"
       ],
       repoUrl: null,
       repoLabel: null
     },
     {
-      id: "solve-secret",
+      id: "hangman-game",
       category: "python",
-      categoryLabel: "PYTHON · GUI",
-      period: "2019.07.22",
-      title: "암호화·복호화 GUI 프로그램 (SolveSecret)",
-      subtitle: "Python 3와 PyQt4로 제작한 치환 키 기반 평문 암호화 및 암호문 복호화 데스크톱 프로그램",
+      categoryLabel: "PYTHON · CLI",
+      period: "2019.12.27",
+      title: "행맨 게임 (Hangman Game)",
+      subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
       summary:
-        "PyQt4(QMainWindow)를 사용해 평문 암호화, 암호문 복호화, 사용자 정의 치환 키 관리 기능을 GUI로 구현한 데스크톱 프로그램(Secret Master)입니다.",
-      role: "GUI 화면 구성 및 암·복호화 로직 단독 구현",
-      stack: ["Python 3", "PyQt4"],
-      highlights: [
-        "평문 암호화 및 암호문 복호화 모드 전환 UI와 입력/결과 화면 구성",
-        "치환 키 리스트 조회, 추가(subKey 서브 윈도우), 선택 삭제 및 전체 삭제 기능 구현",
-        "배경·잠금 아이콘 이미지 리소스를 적용한 데스크톱 윈도우 인터페이스 제작"
+        "외부 패키지 없이 Python 기본 문법과 random.randint만으로 단어 추리 루프, 단계별 ASCII 그래픽, 사용자 입력 예외 검사를 구현한 콘솔 행맨 게임입니다.",
+      role: "게임 루프 및 입력 검증 로직 단독 구현",
+      stack: ["Python 3", "random"],
+      workflow: [
+        "word()로 내장 영단어 목록에서 1개 단어를 무작위 선택하고 blank()로 '-' 마스킹 문자열 생성",
+        "guess()에서 1글자 영문 소문자 여부 및 이미 틀렸거나 맞힌 글자 중복 입력을 차단",
+        "포함 여부에 따라 '-'를 알파벳으로 치환하거나 HangmanImage 단계를 올려 7단계 ASCII 아트 출력",
+        "6회 오답(패배) 또는 전체 글자 완성(승리) 시 결과 출력 후 재시작 여부 확인"
       ],
-      repoUrl: "https://github.com/sleepycode03/SolveSecret",
+      highlights: [
+        "오답 횟수에 따라 단계별로 그려지는 7단계 ASCII 행맨 그래픽 구현",
+        "입력 길이·문자 종류·중복 입력(오답/정답 모두)까지 세분화해 예외 처리",
+        "외부 라이브러리 없이 표준 라이브러리만으로 완결된 콘솔 게임 루프 구성"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/hangman-game/master/screenshots/cli.png",
+          label: "CLI 실행 화면"
+        }
+      ],
+      repoUrl: "https://github.com/sleepycode03/hangman-game",
+      repoLabel: "GitHub 저장소"
+    },
+    {
+      id: "modify-music-title",
+      category: "python",
+      categoryLabel: "PYTHON · CLI",
+      period: "2019.12.27",
+      title: "음악 파일명 일괄 정리 도구 (modify_music_title)",
+      subtitle: "지정한 폴더 내 음악 파일 이름의 구분자 공백 추가, 앞부분 자르기, 아티스트-제목 순서 변경을 수행하는 Python CLI",
+      summary:
+        "트랙 번호가 붙어 있거나 아티스트-제목 사이 공백·순서가 제각각인 다수의 음악 파일 이름을 지정한 폴더 단위로 한 번에 정리하기 위해 만든 Python CLI 도구입니다.",
+      role: "파일 일괄 처리 CLI 로직 단독 구현",
+      stack: ["Python 3", "os", "sys", "time"],
+      workflow: [
+        "대상 폴더 경로를 입력받아 os.listdir로 현재 파일 목록 조회",
+        "1번('-') 앞뒤 공백 삽입 / 2번(인덱스 슬라이싱으로 앞부분 자르기) / 3번(아티스트·제목 순서 맞바꾸기) 중 선택 실행",
+        "os.rename으로 폴더 내 파일명을 일괄 변경한 뒤 연속 재실행(yes/no) 루프 제공"
+      ],
+      highlights: [
+        "os.listdir 및 os.rename을 활용한 폴더 단위 다중 파일명 일괄 변환 구현",
+        "공백 삽입 · 트랙 번호 자르기 · 아티스트-제목 순서 전환 3가지 패턴을 순차 조합 가능하도록 설계",
+        "잘못된 명령 입력 분기 및 재사용 여부 확인 루프 구성"
+      ],
+      screenshots: [
+        {
+          src: "https://raw.githubusercontent.com/sleepycode03/modify_music_title/master/screenshots/cli.png",
+          label: "CLI 실행 화면"
+        }
+      ],
+      repoUrl: "https://github.com/sleepycode03/modify_music_title",
       repoLabel: "GitHub 저장소"
     },
     {
@@ -157,53 +251,45 @@ window.PORTFOLIO_DATA = {
       title: "V LIVE 댓글 탐색기 (vlive-comment-explorer)",
       subtitle: "Selenium과 BeautifulSoup4로 V LIVE 영상 댓글을 수집·검색하고 유저별 리포트를 생성하는 Python CLI 도구",
       summary:
-        "동적 웹페이지의 대량 댓글을 수집해 로컬 파일(chat_list.txt)로 저장한 뒤, 키워드·작성자 검색 및 유저별 텍스트 리포트 추출까지 처리할 수 있도록 만든 Python 크롤링·탐색 도구입니다. (대상 서비스 종료에 따른 아카이브 프로젝트)",
-      role: "크롤링, 검색 및 리포트 생성 로직 단독 구현",
-      stack: ["Python 3", "Selenium", "BeautifulSoup4"],
+        "특정 영상 페이지의 수천~수만 건 댓글을 Headless Chrome으로 수집해 chat_list.txt로 저장한 뒤, 키워드·작성자 검색 및 유저별 텍스트 리포트를 추출하는 Python 크롤링·탐색 도구입니다. (대상 서비스 종료에 따른 아카이브 프로젝트)",
+      role: "크롤링, DOM 최적화, 검색 및 리포트 생성 단독 구현",
+      stack: ["Python 3", "Selenium", "BeautifulSoup4", "datetime"],
+      workflow: [
+        "영상 URL 입력 후 Headless Chrome으로 페이지네이션 버튼을 반복 클릭하며 전체 댓글 로딩",
+        "BeautifulSoup4로 닉네임·내용·이모티콘 URL·작성 시각을 파싱해 chat_list.txt 저장",
+        "수집된 메모리 리스트를 유지한 채 1) 내용 검색, 2) 작성자 검색, 3) 유저별 리포트(.txt) 생성 메뉴 실행"
+      ],
       highlights: [
-        "Headless Chrome으로 댓글 페이지네이션을 순회하며 닉네임·내용·이모티콘·작성 시각 수집",
-        "대량 댓글 로딩 시 이미 로드된 댓글 DOM 노드를 hide() 처리해 브라우저 렌더링 부하 완화",
-        "최초 1회 수집 후 메모리 내 데이터에서 키워드 검색, 작성자 검색, 유저별 리포트 파일 생성 지원"
+        "대량 댓글 로딩 시 이미 처리한 댓글 DOM 노드를 hide() 처리해 브라우저 렌더링 부하 완화",
+        "최초 1회 수집 후 재요청 없이 인메모리 리스트에서 즉시 검색·리포트 생성하도록 설계",
+        "동일 분 내 다중 유저 리포트 생성 시 덮어쓰기를 방지하도록 파일명에 유저명 반영",
+        "실제 영상 기준 댓글 1,000건(약 1분) · 10,000건(약 40~50분) 수집 소요 시간 실측 검증"
       ],
       repoUrl: "https://github.com/sleepycode03/vlive-comment-explorer",
       repoLabel: "GitHub 저장소"
     },
     {
-      id: "modify-music-title",
+      id: "solve-secret",
       category: "python",
-      categoryLabel: "PYTHON · CLI",
-      period: "2019.12.27",
-      title: "음악 파일명 일괄 정리 도구 (modify_music_title)",
-      subtitle: "지정한 폴더 내 음악 파일 이름의 구분자 공백 추가, 앞부분 자르기, 아티스트-제목 순서 변경을 수행하는 Python CLI 도구",
+      categoryLabel: "PYTHON · GUI",
+      period: "2019.07.22",
+      title: "암호화·복호화 GUI 프로그램 (SolveSecret)",
+      subtitle: "Python 3와 PyQt4로 제작한 사용자 정의 치환 키 기반 평문 암호화 및 암호문 복호화 데스크톱 프로그램",
       summary:
-        "폴더 안에 모여 있는 다수의 음악 파일 이름을 반복 작업 없이 규칙에 맞게 일괄 정리하기 위해 만든 Python 콘솔 유틸리티입니다.",
-      role: "파일 일괄 처리 CLI 로직 단독 구현",
-      stack: ["Python 3", "os"],
-      highlights: [
-        "os.listdir 및 os.rename을 활용한 폴더 단위 파일명 일괄 변경 기능 구현",
-        "'-' 구분자 앞뒤 공백 삽입, 지정 글자 수만큼 앞부분 제거, 아티스트-제목 순서 맞바꾸기 3가지 모드 제공",
-        "잘못된 명령 입력 처리 및 작업 완료 후 재실행 여부 확인 루프 구성"
+        "사용자 정의 치환(Substitution) 키 테이블을 등록·관리하면서 평문을 암호화하거나 암호문을 복호화할 수 있는 PyQt4 데스크톱 GUI 프로그램(Secret Master)입니다.",
+      role: "GUI 화면 구성 및 치환 암·복호화 로직 단독 구현",
+      stack: ["Python 3", "PyQt4"],
+      workflow: [
+        "메인 화면(MyDialog)에서 암호문 복호화 또는 평문 암호화 모드 선택",
+        "필요 시 Modify key list → addKey(subKey 서브 윈도우)에서 '원본:치환' 형식으로 새 키 등록 및 형식 검증",
+        "입력창(QTextEdit)에 문장을 넣고 Start 클릭 시 등록된 모든 키 테이블을 순회해 치환 결과를 QListWidget에 출력"
       ],
-      repoUrl: "https://github.com/sleepycode03/modify_music_title",
-      repoLabel: "GitHub 저장소"
-    },
-    {
-      id: "hangman-game",
-      category: "python",
-      categoryLabel: "PYTHON · CLI",
-      period: "2019.12.27",
-      title: "행맨 게임 (Hangman Game)",
-      subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
-      summary:
-        "외부 라이브러리 없이 Python 기본 문법과 random 모듈만으로 구현한 텍스트 기반 행맨(Hangman) 게임입니다.",
-      role: "게임 루프 및 입력 검증 로직 단독 구현",
-      stack: ["Python 3"],
       highlights: [
-        "오답 횟수(최대 6회)에 따라 7단계 ASCII 행맨 그래픽 출력",
-        "한 글자 영문 소문자 여부, 이미 틀린 글자, 이미 맞힌 글자 중복 입력 검사 구현",
-        "승리·패배 판정 시 정답 공개 및 재시작 선택 기능 제공"
+        "QMainWindow 단일 창 내 상태 변수(MainWindowState) 기반 화면 전환 및 뒤로가기 흐름 구현",
+        "기본 시저 치환 키 외 다수의 사용자 정의 키를 추가·조회·선택 삭제·전체 삭제하는 관리 UI 구성",
+        "subKey 서브 윈도우 입력 포맷 검증 및 QMessageBox 오류 알림 처리"
       ],
-      repoUrl: "https://github.com/sleepycode03/hangman-game",
+      repoUrl: "https://github.com/sleepycode03/SolveSecret",
       repoLabel: "GitHub 저장소"
     }
   ],
