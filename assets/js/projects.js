@@ -34,6 +34,7 @@ window.PORTFOLIO_DATA = {
       items: [
         { name: "Kotlin (Android)", primary: false },
         { name: "React Native", primary: false },
+        { name: "Python (PyQt4 / CLI)", primary: false },
         { name: "C# (.NET / Unity)", primary: false },
         { name: "Java", primary: false },
         { name: "C (Arduino)", primary: false }
@@ -127,6 +128,63 @@ window.PORTFOLIO_DATA = {
       ],
       repoUrl: null,
       repoLabel: null
+    },
+    {
+      id: "solve-secret",
+      category: "python",
+      categoryLabel: "PYTHON · GUI",
+      period: "2019.07",
+      title: "암호화·복호화 GUI 프로그램 (SolveSecret)",
+      subtitle: "Python 3와 PyQt4로 제작한 치환 키 기반 평문 암호화 및 암호문 복호화 데스크톱 프로그램",
+      summary:
+        "PyQt4(QMainWindow)를 사용해 평문 암호화, 암호문 복호화, 사용자 정의 치환 키 관리 기능을 GUI로 구현한 데스크톱 프로그램(Secret Master)입니다.",
+      role: "GUI 화면 구성 및 암·복호화 로직 단독 구현",
+      stack: ["Python 3", "PyQt4"],
+      highlights: [
+        "평문 암호화 및 암호문 복호화 모드 전환 UI와 입력/결과 화면 구성",
+        "치환 키 리스트 조회, 추가(subKey 서브 윈도우), 선택 삭제 및 전체 삭제 기능 구현",
+        "배경·잠금 아이콘 이미지 리소스를 적용한 데스크톱 윈도우 인터페이스 제작"
+      ],
+      repoUrl: "https://github.com/sleepycode03/SolveSecret",
+      repoLabel: "GitHub 저장소"
+    },
+    {
+      id: "modify-music-title",
+      category: "python",
+      categoryLabel: "PYTHON · CLI",
+      period: "2019.12",
+      title: "음악 파일명 일괄 정리 도구 (modify_music_title)",
+      subtitle: "지정한 폴더 내 음악 파일 이름의 구분자 공백 추가, 앞부분 자르기, 아티스트-제목 순서 변경을 수행하는 Python CLI 도구",
+      summary:
+        "폴더 안에 모여 있는 다수의 음악 파일 이름을 반복 작업 없이 규칙에 맞게 일괄 정리하기 위해 만든 Python 콘솔 유틸리티입니다.",
+      role: "파일 일괄 처리 CLI 로직 단독 구현",
+      stack: ["Python 3", "os"],
+      highlights: [
+        "os.listdir 및 os.rename을 활용한 폴더 단위 파일명 일괄 변경 기능 구현",
+        "'-' 구분자 앞뒤 공백 삽입, 지정 글자 수만큼 앞부분 제거, 아티스트-제목 순서 맞바꾸기 3가지 모드 제공",
+        "잘못된 명령 입력 처리 및 작업 완료 후 재실행 여부 확인 루프 구성"
+      ],
+      repoUrl: "https://github.com/sleepycode03/modify_music_title",
+      repoLabel: "GitHub 저장소"
+    },
+    {
+      id: "self-made-hangman",
+      category: "python",
+      categoryLabel: "PYTHON · CLI",
+      period: "2019.12",
+      title: "행맨 콘솔 게임 (self_made_hangman)",
+      subtitle: "Python 표준 라이브러리만 사용해 7단계 ASCII 아트와 입력 검증을 구현한 터미널 단어 추리 게임",
+      summary:
+        "외부 라이브러리 없이 Python 기본 문법과 random 모듈만으로 구현한 텍스트 기반 행맨(Hangman) 게임입니다.",
+      role: "게임 루프 및 입력 검증 로직 단독 구현",
+      stack: ["Python 3"],
+      highlights: [
+        "오답 횟수(최대 6회)에 따라 7단계 ASCII 행맨 그래픽 출력",
+        "한 글자 영문 소문자 여부, 이미 틀린 글자, 이미 맞힌 글자 중복 입력 검사 구현",
+        "승리·패배 판정 시 정답 공개 및 재시작 선택 기능 제공"
+      ],
+      repoUrl: "https://github.com/sleepycode03/self_made_hangman",
+      repoLabel: "GitHub 저장소"
     }
   ],
 
